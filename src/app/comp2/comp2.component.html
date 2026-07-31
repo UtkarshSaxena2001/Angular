@@ -1,0 +1,15 @@
+<section class="panel">
+  <p class="label">Comp2</p>
+  <h2>Add Two Numbers</h2>
+  <p class="copy">Type any two values and calculate their sum.</p>
+
+  <label for="numberOne">Enter no1</label>
+  <input id="numberOne" type="number" [(ngModel)]="no1">
+
+  <label for="numberTwo">Enter no2</label>
+  <input id="numberTwo" type="number" [(ngModel)]="no2">
+
+  <button type="button" (click)="add()">Add numbers</button>
+
+  <h3>Result: {{ result }}</h3>
+</section>

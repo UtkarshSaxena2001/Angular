@@ -1,0 +1,23 @@
+<section class="forum-shell">
+  <header class="forum-header">
+    <div>
+      <p class="eyebrow">Community</p>
+      <h2>Forum</h2>
+    </div>
+    <button type="button">New topic</button>
+  </header>
+
+  <div class="topic-list">
+    <article class="topic" *ngFor="let topic of topics">
+      <div>
+        <h3>{{ topic.title }}</h3>
+        <p>Started by {{ topic.author }}</p>
+      </div>
+      <div class="topic-meta">
+        <strong>{{ topic.replies }}</strong>
+        <span>replies</span>
+      </div>
+      <p class="activity">{{ topic.lastActivity }}</p>
+    </article>
+  </div>
+</section>

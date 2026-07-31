@@ -1,0 +1,65 @@
+.panel {
+  height: 100%;
+  padding: 20px;
+  border: 1px solid #dccfc1;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 30px rgba(86, 71, 55, 0.08);
+}
+
+.label {
+  margin: 0 0 8px;
+  color: #8f4d2e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.one {
+  color: green;
+}
+
+.two {
+  color: red;
+}
+
+.three {
+  color: blue;
+}
+
+h2,
+h3 {
+  margin: 0 0 10px;
+}
+
+.copy,
+.status {
+  color: #516056;
+  line-height: 1.5;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px solid #cdb8a3;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #8f4d2e;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 10px 14px;
+}

@@ -1,0 +1,47 @@
+<section class="panel">
+  <p class="label">Comp1</p>
+  <h2>Name Binding</h2>
+  <p class="copy">Update the input and the greeting changes instantly.</p>
+
+  <label for="nameInput">Enter your name</label>
+  <input id="nameInput" type="text" [(ngModel)]="myName">
+
+  <h3>Welcome {{ myName }}</h3>
+
+  <table border="2">
+    <tr>
+      <td>
+        Name
+      </td>
+      <td>
+        salary
+      </td>
+    </tr>
+    <tr *ngFor="let e of emps1">
+      <td>
+        {{e.name}}
+      </td>
+      <td>
+        {{e.salary}}
+      </td>
+    </tr>
+  </table>
+
+  <select>
+    <option *ngFor="let e of emps1">{{e.name}}</option>
+  </select>
+
+  <h1> Demo using ngSwitch and ngClass</h1>
+
+
+  <ul *ngFor="let p1 of people" [ngSwitch]="p1.country">
+      <li *ngSwitchCase="'UK'" [ngClass]="'one'">{{p1.name}} of age {{p1.age}} is from the country {{p1.country}}</li>
+      <li *ngSwitchCase="'USA'" [ngClass]="'two'">{{p1.name}} of age {{p1.age}} is from the country {{p1.country}}</li>
+      <li *ngSwitchCase="'India'" [ngClass]="'three'">{{p1.name}} of age {{p1.age}} is from the country {{p1.country}}</li>
+  </ul>
+
+
+  <button type="button" (mouseover)="welcome()">Mouse over me</button>
+  <p *ngIf="hoverMessage" class="status">{{ hoverMessage }}</p>
+  <p *ngIf="!hoverMessage" class="status">Move over the button to trigger the message.</p>
+</section>

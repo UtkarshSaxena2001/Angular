@@ -1,0 +1,18 @@
+<section class="panel">
+  <p class="label">Country</p>
+  <h2>Country Details</h2>
+  <p class="copy">Choose a country to view its capital and language.</p>
+
+  <label for="countrySelect">Select country</label>
+  <select id="countrySelect" [(ngModel)]="selectedCountryName">
+    <option *ngFor="let country of countries" [value]="country.name">
+      {{ country.name }}
+    </option>
+  </select>
+
+  <div *ngIf="selectedCountry" class="details">
+    <p><strong>Name:</strong> {{ selectedCountry.name }}</p>
+    <p><strong>Capital:</strong> {{ selectedCountry.capital }}</p>
+    <p><strong>Language:</strong> {{ selectedCountry.language }}</p>
+  </div>
+</section>
